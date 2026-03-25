@@ -1,0 +1,16 @@
+complaint_id,category,priority,reason,flag
+KM-202401,Streetlight,Standard,Identified as Streetlight due to 'lamp' in description.,
+KM-202402,Heritage Damage,Standard,Identified as Heritage Damage due to 'historic' in description.,
+KM-202405,Heritage Damage,Standard,Identified as Heritage Damage due to 'museum' in description.,
+KM-202409,Pothole,Standard,Identified as Pothole due to 'pothole' in description.,
+KM-202410,Pothole,Standard,Identified as Pothole due to 'pothole' in description.,
+KM-202411,Pothole,Standard,Identified as Pothole due to 'pothole' in description.,
+KM-202415,Drain Blockage,Standard,Identified as Drain Blockage due to 'drain' in description.,
+KM-202418,Waste,Standard,Identified as Waste due to 'waste' in description.,
+KM-202421,Pothole,Urgent,Identified as Pothole due to 'pit' in description.,
+KM-202422,Other,Standard,Classified based on general context.,NEEDS_REVIEW
+KM-202426,Heritage Damage,Standard,Identified as Heritage Damage due to 'heritage' in description.,
+KM-202430,Waste,Standard,Identified as Waste due to 'smell' in description.,
+KM-202434,Heritage Damage,Standard,Identified as Heritage Damage due to 'heritage' in description.,
+KM-202436,Streetlight,Standard,Identified as Streetlight due to 'darkness' in description.,
+KM-202438,Heritage Damage,Standard,Identified as Heritage Damage due to 'heritage' in description.,

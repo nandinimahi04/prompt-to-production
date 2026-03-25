@@ -1,0 +1,16 @@
+complaint_id,category,priority,reason,flag
+PM-202401,Pothole,Standard,Identified as Pothole due to 'pothole' in description.,
+PM-202402,Pothole,Urgent,Identified as Pothole due to 'pothole' in description.,
+PM-202406,Flooding,Standard,Identified as Flooding due to 'flood' in description.,
+PM-202408,Flooding,Standard,Identified as Flooding due to 'flood' in description.,
+PM-202410,Streetlight,Standard,Identified as Streetlight due to 'light' in description.,
+PM-202411,Streetlight,Urgent,Identified as Streetlight due to 'light' in description.,
+PM-202413,Waste,Standard,Identified as Waste due to 'garbage' in description.,
+PM-202418,Noise,Standard,Identified as Noise due to 'music' in description.,
+PM-202419,Road Damage,Standard,Identified as Road Damage due to 'crack' in description.,
+PM-202420,Other,Urgent,Identified as Other due to 'injury' in description.,NEEDS_REVIEW
+PM-202427,Flooding,Standard,Identified as Flooding due to 'flood' in description.,
+PM-202428,Waste,Standard,Identified as Waste due to 'dead animal' in description.,
+PM-202430,Streetlight,Standard,Identified as Streetlight due to 'light' in description.,
+PM-202433,Waste,Standard,Identified as Waste due to 'waste' in description.,
+PM-202446,Road Damage,Urgent,Identified as Road Damage due to 'tile' in description.,

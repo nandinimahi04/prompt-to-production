@@ -1,16 +1,12 @@
-# skills.md
-# INSTRUCTIONS: Generate a draft by prompting AI, then manually refine this file.
-# Delete these comments before committing.
-
 skills:
-  - name: [skill_name]
-    description: [One sentence — what does this skill do?]
-    input: [What does it receive? Type and format.]
-    output: [What does it return? Type and format.]
-    error_handling: [What does it do when input is invalid or ambiguous?]
+  - name: retrieve_policy
+    description: Loads a .txt policy file and returns its content as structured, numbered sections.
+    input: File path (string) to a .txt policy document.
+    output: Content as structured numbered sections (e.g., dictionary or JSON format).
+    error_handling: Return an error if file is missing, unreadable, or doesn't follow a numbered clause structure.
 
-  - name: [second_skill_name]
-    description: [One sentence]
-    input: [Type and format]
-    output: [Type and format]
-    error_handling: [What does it do when input is invalid or ambiguous?]
+  - name: summarize_policy
+    description: Takes structured sections and produces a compliant summary with clause references.
+    input: Structured policy sections (dictionary/JSON).
+    output: Compliant summary text including all clauses with references (string).
+    error_handling: If input format is invalid or key sections are missing, refuse to summarize and request a re-parsed input.

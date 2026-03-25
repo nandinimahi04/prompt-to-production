@@ -1,0 +1,16 @@
+complaint_id,category,priority,reason,flag
+AM-202401,Other,Standard,Classified based on general context.,NEEDS_REVIEW
+AM-202402,Other,Standard,Classified based on general context.,NEEDS_REVIEW
+AM-202405,Other,Standard,Classified based on general context.,NEEDS_REVIEW
+AM-202406,Heat Hazard,Standard,Identified as Heat Hazard due to 'heat' in description.,
+AM-202407,Other,Urgent,Identified as Other due to 'child' in description.,NEEDS_REVIEW
+AM-202410,Pothole,Standard,Identified as Pothole due to 'pothole' in description.,
+AM-202414,Other,Standard,Classified based on general context.,NEEDS_REVIEW
+AM-202417,Waste,Standard,Identified as Waste due to 'waste' in description.,
+AM-202421,Noise,Standard,Identified as Noise due to 'music' in description.,
+AM-202424,Other,Standard,Classified based on general context.,NEEDS_REVIEW
+AM-202429,Other,Standard,Classified based on general context.,NEEDS_REVIEW
+AM-202431,Heritage Damage,Standard,Identified as Heritage Damage due to 'heritage' in description.,
+AM-202435,Heat Hazard,Standard,Identified as Heat Hazard due to 'heat' in description.,
+AM-202444,Waste,Standard,Identified as Waste due to 'waste' in description.,
+AM-202445,Heat Hazard,Standard,Identified as Heat Hazard due to 'sun' in description.,

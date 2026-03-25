@@ -1,0 +1,16 @@
+complaint_id,category,priority,reason,flag
+GH-202401,Flooding,Urgent,Identified as Flooding due to 'flood' in description.,
+GH-202402,Flooding,Standard,Identified as Flooding due to 'flood' in description.,
+GH-202406,Noise,Standard,Identified as Noise due to 'construction' in description.,
+GH-202407,Drain Blockage,Standard,Identified as Drain Blockage due to 'drain' in description.,
+GH-202410,Pothole,Standard,Identified as Pothole due to 'pothole' in description.,
+GH-202411,Pothole,Urgent,Identified as Pothole due to 'pothole' in description.,
+GH-202412,Pothole,Urgent,Identified as Pothole due to 'pothole' in description.,
+GH-202417,Waste,Standard,Identified as Waste due to 'garbage' in description.,
+GH-202420,Noise,Standard,Identified as Noise due to 'construction' in description.,
+GH-202422,Other,Urgent,Identified as Other due to 'collapse' in description.,NEEDS_REVIEW
+GH-202424,Flooding,Standard,Identified as Flooding due to 'flood' in description.,
+GH-202428,Waste,Standard,Identified as Waste due to 'waste' in description.,
+GH-202432,Other,Standard,Classified based on general context.,NEEDS_REVIEW
+GH-202448,Flooding,Standard,Identified as Flooding due to 'flood' in description.,
+GH-202438,Other,Standard,Classified based on general context.,NEEDS_REVIEW
